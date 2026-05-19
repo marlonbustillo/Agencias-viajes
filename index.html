@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TravelWorld Experience</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div>
+      <h1>TravelWorld Experience</h1>
+      <p>Control de ventas turísticas</p>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <section class="panel form-panel">
+      <h2>Nueva venta</h2>
+
+      <label>Cliente</label>
+      <input type="text" id="nombre">
+
+      <label>Servicio</label>
+      <select id="servicio">
+        <option value="0">Tiquetes Aéreos</option>
+        <option value="1">Hospedaje</option>
+        <option value="2">Alquiler de Vehículos</option>
+        <option value="3">Pasadías Turísticos</option>
+      </select>
+
+      <label>Valor</label>
+      <input type="number" id="valor">
+
+      <button onclick="agregarVenta()">Registrar venta</button>
+    </section>
+
+    <section class="panel data-panel">
+
+      <div class="stats">
+        <div class="stat">
+          <h3 id="totalVentas">0</h3>
+          <p>Total ventas</p>
+        </div>
+
+        <div class="stat">
+          <h3 id="cantidadVentas">0</h3>
+          <p>Registros</p>
+        </div>
+      </div>
+
+      <h2>Registro</h2>
+      <div id="lista"></div>
+
+      <button class="secondary" onclick="reiniciar()">Limpiar todo</button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
